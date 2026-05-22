@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de Tareas Profesional</title>
+  <!-- Font Awesome para iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./tareas.css">
+</head>
+<body>
+
+  <header>
+    <main id="contenedor"></main>
+    <img src="./logo.png" alt="Logo" class="logo">
+  </header>
+
+  <main>
+    <form id="usuario" class="formulario">
+      <input type="text" id="inputTarea" placeholder="¿Qué planes tienes hoy?" autofocus>
+      <button type="submit" id="agregar">
+        <i class="fa-solid fa-plus"></i>
+      </button>
+    </form>
+
+    <section class="lista" id="contLista">
+      <!-- Las tareas se inyectan aquí -->
+    </section>
+
+    <section id="estadistica" class="stats">
+      <span class="stat-item">Pendientes: <b id="numPendientes">0</b></span>
+      <span class="stat-item">Completadas: <b id="numCompletadas">0</b></span>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Michel Calderon • Systems Engineering Student</p>
+  </footer>
+
+  <script src="./tarea.js"></script>
+</body>
+</html>

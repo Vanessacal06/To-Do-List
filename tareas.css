@@ -1,0 +1,161 @@
+:root {
+  --bg-color: #0f172a;
+  --card-bg: #1e293b;
+  --text-main: #f8fafc;
+  --accent: #38bdf8;
+  --accent-hover: #0ea5e9;
+  --danger: #ef4444;
+  --success: #22c55e;
+  --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.logo {
+  max-width: 120px;
+  margin-top: 15px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: var(--accent);
+  letter-spacing: -1px;
+}
+
+h2 {
+  font-size: 1rem;
+  font-weight: 300;
+  opacity: 0.8;
+}
+
+.formulario {
+  display: flex;
+  max-width: 500px;
+  margin: 0 auto 30px auto;
+  gap: 10px;
+  padding: 0 20px;
+}
+
+#inputTarea {
+  flex-grow: 1;
+  background: var(--card-bg);
+  border: 2px solid transparent;
+  padding: 12px 20px;
+  border-radius: 12px;
+  color: white;
+  font-size: 1rem;
+  transition: border 0.3s ease;
+}
+
+#inputTarea:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+#agregar {
+  background: var(--accent);
+  border: none;
+  width: 50px;
+  border-radius: 12px;
+  color: var(--bg-color);
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+#agregar:hover {
+  background: var(--accent-hover);
+  transform: scale(1.05);
+}
+
+.lista {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.tareas {
+  background: var(--card-bg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease;
+}
+
+.tareas:hover {
+  transform: translateX(5px);
+}
+
+.tareas label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 12px;
+}
+
+.tareas input[type="checkbox"] {
+  accent-color: var(--success);
+  width: 18px;
+  height: 18px;
+}
+
+.borrar {
+  color: #64748b;
+  transition: color 0.3s ease;
+}
+
+.borrar:hover {
+  color: var(--danger);
+  cursor: pointer;
+}
+
+.stats {
+  text-align: center;
+  margin-top: 20px;
+  padding: 20px;
+}
+
+.stat-item {
+  margin: 0 10px;
+  padding: 5px 15px;
+  background: var(--card-bg);
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+footer {
+  margin-top: auto;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+  h1 { font-size: 1.8rem; }
+  .formulario { flex-direction: row; }
+}
